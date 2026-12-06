@@ -1,5 +1,5 @@
 class Keep < Formula
-  desc "Share files from your terminal with a link."
+  desc "Share files from your terminal with a link"
   homepage "https://github.com/Stoffbergie/keep"
   version "0.8.0"
   license "MIT"

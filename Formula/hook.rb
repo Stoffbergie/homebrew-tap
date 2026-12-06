@@ -1,5 +1,5 @@
 class Hook < Formula
-  desc "Capture, inspect and replay webhooks to localhost."
+  desc "Capture, inspect and replay webhooks to localhost"
   homepage "https://github.com/Stoffbergie/hook"
   version "0.2.0"
   license "MIT"
