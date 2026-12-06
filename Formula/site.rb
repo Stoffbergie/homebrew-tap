@@ -1,5 +1,5 @@
 class Site < Formula
-  desc "Deploy static files to a live URL in one command."
+  desc "Deploy static files to a live URL in one command"
   homepage "https://github.com/Stoffbergie/site"
   version "0.5.0"
   license "MIT"

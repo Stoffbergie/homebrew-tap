@@ -1,5 +1,5 @@
 class Beam < Formula
-  desc "Share local servers through public HTTPS URLs."
+  desc "Share local servers through public HTTPS URLs"
   homepage "https://github.com/Stoffbergie/beam"
   version "0.4.0"
   license "MIT"
