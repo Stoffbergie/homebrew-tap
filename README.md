@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-Homebrew formulae and casks from [Stoffberg](https://github.com/Stoffberg).
+Homebrew formulae and casks for [Stoffbergie](https://github.com/Stoffbergie) tools.
 
 ## Available
 

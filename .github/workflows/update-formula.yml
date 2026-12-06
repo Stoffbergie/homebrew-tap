@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       formula:
-        description: "Formula to update (keep or beam)"
+        description: "Formula to update (keep, beam, hook or site)"
         required: true
         default: keep
       version:
