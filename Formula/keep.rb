@@ -1,28 +1,28 @@
 class Keep < Formula
   desc "Share files from your terminal with a link"
   homepage "https://github.com/Stoffbergie/keep"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Stoffbergie/keep/releases/download/v#{version}/keep-x86_64-apple-darwin.tar.gz"
-      sha256 "add1d04e93dae7848dcc087d605e815369c68c52cf91a20a8375f5d4d957f1b1"
+      sha256 "f03d6bc4193331c99c72bcdf059875791eeedfab10110cfc58288a552ab1a619"
     end
     on_arm do
       url "https://github.com/Stoffbergie/keep/releases/download/v#{version}/keep-aarch64-apple-darwin.tar.gz"
-      sha256 "418a92a8987aeefb1f95e0a53ab4dcaf979b607d222be57006942a5777cd9707"
+      sha256 "07f6afb1c24c7b0dab952f75d492e6025c8fa84b5ed8952bec2e2d0dee506dcd"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Stoffbergie/keep/releases/download/v#{version}/keep-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dc4dfe2596373f07e09698dc02384ea799a541008c41f2a5a43bf857331b526a"
+      sha256 "d05d643a8ccbcf599e8020253f8e46ca521096c1a8e742b0d8c7c704c9f341ec"
     end
     on_arm do
       url "https://github.com/Stoffbergie/keep/releases/download/v#{version}/keep-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f2a6b32a4dc801f4e0cd9100e0f2abe982e408e19340031961894c56b5d6c8cb"
+      sha256 "e5f6fe47769e48874642bfb976ddcedf9fba9217567b5fcd1992a64f7b956306"
     end
   end
 
