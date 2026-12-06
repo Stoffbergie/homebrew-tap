@@ -1,28 +1,28 @@
 class Hook < Formula
   desc "Capture, inspect and replay webhooks to localhost"
   homepage "https://github.com/Stoffbergie/hook"
-  version "0.2.3"
+  version "0.2.4"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Stoffbergie/hook/releases/download/v#{version}/hook-x86_64-apple-darwin.tar.gz"
-      sha256 "c4fe3493ca584d700bfd5e274212f57e4cf35b6f2d63033a3dc6a084c85b127d"
+      sha256 "f381f5d4e7b8a20386e6ffe9ee32c77de1d5ce0a94cf233cb480da68802d8c97"
     end
     on_arm do
       url "https://github.com/Stoffbergie/hook/releases/download/v#{version}/hook-aarch64-apple-darwin.tar.gz"
-      sha256 "d4b565f0ea431f35cc9e1aafb66df9d8c9582947e1d9de292c9a72b524a150e1"
+      sha256 "1d17ca2a518ea6539ccf85c9b2dbcab2fc6779b6e97e38c7cd4ff33ac8cffac0"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Stoffbergie/hook/releases/download/v#{version}/hook-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d9984f4aed3ec1131f4c0626eb800d077ca655f744a951f5f4a03024964c8d5b"
+      sha256 "fee0e9756715ec376978135fbaf8dad43a47bf380ef0d9424e2b3f41bc5bbdab"
     end
     on_arm do
       url "https://github.com/Stoffbergie/hook/releases/download/v#{version}/hook-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fcd5b12321f0952ac7385a4f13a1e9e6cd88f015b855ed5842ed8858095c6e9a"
+      sha256 "1e1cd98797dc7b3431f1d72e52a351a1142aa7f365e4d1c501f1595cf428c192"
     end
   end
 
