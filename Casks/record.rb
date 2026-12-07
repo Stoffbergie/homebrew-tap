@@ -1,12 +1,12 @@
 cask "record" do
-  version "0.3.1"
+  version "0.3.2"
 
   on_intel do
-    sha256 "384ecfb3f8c76269499763fab02452b57f92689de68a1a98d5cebd0703fe278a"
+    sha256 "6251370743429d83326e78d4642f21695dd0b9f885806e024dc364f4cdab8d03"
     url "https://github.com/Stoffbergie/record/releases/download/v#{version}/Record_#{version}_x64.dmg"
   end
   on_arm do
-    sha256 "1bf47e23d3f36e6ba3e7b45ec3014f62c3935c4c57d5ec1c64a759f99f2ac6f5"
+    sha256 "127f2a462084322561b194d46bcd52fd9b8f6d2b26b42893a3108a8aa6ac7ada"
     url "https://github.com/Stoffbergie/record/releases/download/v#{version}/Record_#{version}_aarch64.dmg"
   end
 
