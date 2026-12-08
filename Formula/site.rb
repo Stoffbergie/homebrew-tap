@@ -1,28 +1,28 @@
 class Site < Formula
   desc "Deploy static files to a live URL in one command"
   homepage "https://github.com/Stoffbergie/site"
-  version "0.5.1"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Stoffbergie/site/releases/download/v#{version}/site-x86_64-apple-darwin.tar.gz"
-      sha256 "839e6685a2e5b5004bfa8e59b1d701cac8becc34e5fa1e74ead290e2a4b4409c"
+      sha256 "030ed6757a361913677077937c649135d688bbab205afa0c844674890015995f"
     end
     on_arm do
       url "https://github.com/Stoffbergie/site/releases/download/v#{version}/site-aarch64-apple-darwin.tar.gz"
-      sha256 "725971b1448c98b8fc14b1f567394b60490d3a30ca7d813b8b74ceb8ce2adca3"
+      sha256 "bbece42b5daea71e965758ace956a2df64985fdb6575ebd597b7c312dee2a2be"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Stoffbergie/site/releases/download/v#{version}/site-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d6df75a7637122505bb9aa146eb619cec28cf079e71d27867408a7e0a64db6cd"
+      sha256 "e023e359b45b960bf9e84c2d304f87a004e2f83b8575c47728aead286555d4fc"
     end
     on_arm do
       url "https://github.com/Stoffbergie/site/releases/download/v#{version}/site-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f293c61de0da776ff9be6839c87654d84a069b3b981d6b1d671597650f24a87d"
+      sha256 "1616819792a39c6174deebdc71d8e00347ea2e1dbc698a0cb2dab8fbb71df044"
     end
   end
 
