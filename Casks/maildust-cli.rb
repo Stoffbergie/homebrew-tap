@@ -8,7 +8,7 @@ cask "maildust-cli" do
   homepage "https://maildust.stoff.dev/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Maildust Helper.app"
   binary "#{appdir}/Maildust Helper.app/Contents/Resources/cli/maildust"
