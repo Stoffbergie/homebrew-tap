@@ -16,7 +16,9 @@ cask "maildust" do
   zap trash: [
     "~/Library/Application Support/Maildust",
     "~/Library/Caches/Maildust",
-    "~/Library/Preferences/app.mailbridge.desktop.plist",
-    "~/Library/Saved Application State/app.mailbridge.desktop.savedState",
+    "~/Library/Caches/maildust-updater",
+    "~/Library/Logs/Maildust",
+    "~/Library/Preferences/dev.stoff.maildust.plist",
+    "~/Library/Saved Application State/dev.stoff.maildust.savedState",
   ]
 end
