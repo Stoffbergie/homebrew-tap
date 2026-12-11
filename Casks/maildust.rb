@@ -1,6 +1,6 @@
 cask "maildust" do
-  version "0.3.0"
-  sha256 "e7f11b6b3dfed58ae12ddfab734224bd9258da292644738808ce91624d93eb2d"
+  version "0.3.1"
+  sha256 "c73f2cdbbad6b4f6825bf4e166a50e013fad1823c9a97e201627c1ee6c814bd0"
 
   url "https://github.com/Stoffbergie/maildust/releases/download/v#{version}/Maildust-arm64.dmg"
   name "Maildust"
