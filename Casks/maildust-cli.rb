@@ -1,6 +1,6 @@
 cask "maildust-cli" do
-  version "0.3.3"
-  sha256 "6edc2e595663a61def7209cac0efeab92eade5ab05d2491d1f8771a5f07656ec"
+  version "0.3.4"
+  sha256 "91d16396b7e116df576b489e2bd49595e3fc80606181211e5452de2b0f3ddd8d"
 
   url "https://github.com/Stoffbergie/maildust/releases/download/v#{version}/maildust-cli-arm64.tar.gz"
   name "Maildust CLI"
