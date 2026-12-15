@@ -1,6 +1,6 @@
 cask "teamdust-cli" do
-  version "2.0.0"
-  sha256 "27500fc6f6305af399ce879c8e2b0fef7164ddf8007be038030b83263cc4afd2"
+  version "2.1.0"
+  sha256 "2203c9c676ad77f3c6a9c46e8c98e64dee859e2f9f9c7abc5a837dc175e4f00a"
 
   url "https://github.com/Stoffbergie/teamdust/releases/download/v#{version}/teamdust-cli-arm64.tar.gz"
   name "Teamdust CLI"
