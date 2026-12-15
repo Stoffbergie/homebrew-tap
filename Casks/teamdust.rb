@@ -1,6 +1,6 @@
 cask "teamdust" do
   version "2.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "6a579f5a5181923dcfcb1eba78f1a956881a6618ab026d4c0ba97c88432ebca1"
 
   url "https://github.com/Stoffbergie/teamdust/releases/download/v#{version}/Teamdust-arm64.dmg"
   name "Teamdust"
