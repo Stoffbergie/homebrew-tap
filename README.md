@@ -9,7 +9,7 @@ Homebrew formulae and casks for [Stoffbergie](https://github.com/Stoffbergie) to
 | [keep](https://github.com/Stoffbergie/keep) | Formula | Share files from your terminal with a link. |
 | [beam](https://github.com/Stoffbergie/beam) | Formula | Share local servers through public HTTPS URLs. |
 | [hook](https://github.com/Stoffbergie/hook) | Formula | Capture, inspect and replay webhooks to localhost. |
-| [site](https://github.com/Stoffbergie/site) | Formula | Deploy static files to a live URL in one command. |
+| [site](https://github.com/Stoffbergie/site) | Formula | Deploy static files to a live URL in one command ([site.stoff.dev](https://site.stoff.dev)). |
 | [record](https://github.com/Stoffbergie/record) | Cask | Track your apps and projects locally on macOS. |
 | [maildust](https://github.com/Stoffbergie/maildust) | Cask | Fast local email client built on Apple Mail's store. |
 | [maildust-cli](https://github.com/Stoffbergie/maildust) | Cask | Standalone CLI and MCP server for Apple Mail via Maildust Helper. |
