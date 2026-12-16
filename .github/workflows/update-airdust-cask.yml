@@ -1,0 +1,56 @@
+name: Update Airdust Cask
+
+on:
+  repository_dispatch:
+    types: [update-airdust-cask]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version (e.g., 0.1.0)"
+        required: true
+      dmg_sha:
+        description: "SHA256 for Airdust-arm64.dmg"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: airdust-cask
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Update cask
+        env:
+          VERSION: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.version || github.event.inputs.version }}
+          DMG_SHA: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.dmg_sha || github.event.inputs.dmg_sha }}
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.]+)?$ ]]
+          [[ "$DMG_SHA" =~ ^[0-9a-f]{64}$ ]]
+
+          sed -i "s/^  version \".*\"/  version \"$VERSION\"/" Casks/airdust.rb
+          sed -i "s/^  sha256 .*/  sha256 \"$DMG_SHA\"/" Casks/airdust.rb
+
+          ruby -c Casks/airdust.rb
+
+      - name: Commit and push
+        env:
+          VERSION: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.version || github.event.inputs.version }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Casks/airdust.rb
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Update airdust to v$VERSION"
+          git push

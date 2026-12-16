@@ -15,6 +15,7 @@ Homebrew formulae and casks for [Stoffbergie](https://github.com/Stoffbergie) to
 | [maildust-cli](https://github.com/Stoffbergie/maildust) | Cask | Standalone CLI and MCP server for Apple Mail via Maildust Helper. |
 | [teamdust](https://github.com/Stoffbergie/teamdust) | Cask | Fast, keyboard-first Microsoft Teams desktop client for macOS. |
 | [teamdust-cli](https://github.com/Stoffbergie/teamdust) | Cask | Standalone CLI and MCP server for Microsoft Teams via Teamdust Helper. |
+| [airdust](https://github.com/Stoffbergie/airdust) | Cask | Fast, local-first macOS mail, chat, and calendar client ([airdust.stoff.dev](https://airdust.stoff.dev)). |
 
 ## Installation
 
@@ -28,6 +29,7 @@ brew install stoffbergie/tap/maildust
 brew install stoffbergie/tap/maildust-cli
 brew install stoffbergie/tap/teamdust
 brew install stoffbergie/tap/teamdust-cli
+brew install stoffbergie/tap/airdust
 ```
 
 ## Update
@@ -43,4 +45,5 @@ brew upgrade maildust
 brew upgrade maildust-cli
 brew upgrade teamdust
 brew upgrade teamdust-cli
+brew upgrade airdust
 ```
