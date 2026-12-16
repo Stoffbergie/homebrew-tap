@@ -1,6 +1,6 @@
 class Site < Formula
   desc "Deploy static files to a live URL in one command"
-  homepage "https://github.com/Stoffbergie/site"
+  homepage "https://site.stoff.dev"
   version "0.7.0"
   license "MIT"
 

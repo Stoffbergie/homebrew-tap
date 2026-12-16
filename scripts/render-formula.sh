@@ -7,11 +7,15 @@ darwin_arm64=$4
 linux_x64=$5
 linux_arm64=$6
 
+homepage="https://github.com/Stoffbergie/$formula"
 case "$formula" in
   keep) desc="Share files from your terminal with a link" ;;
   beam) desc="Share local servers through public HTTPS URLs" ;;
   hook) desc="Capture, inspect and replay webhooks to localhost" ;;
-  site) desc="Deploy static files to a live URL in one command" ;;
+  site)
+    desc="Deploy static files to a live URL in one command"
+    homepage="https://site.stoff.dev"
+    ;;
   *) echo "Unknown formula: $formula" >&2; exit 1 ;;
 esac
 class="$(printf '%s' "$formula" | cut -c1 | tr '[:lower:]' '[:upper:]')$(printf '%s' "$formula" | cut -c2-)"
@@ -19,7 +23,7 @@ class="$(printf '%s' "$formula" | cut -c1 | tr '[:lower:]' '[:upper:]')$(printf 
 cat > "Formula/$formula.rb" << EOF
 class $class < Formula
   desc "$desc"
-  homepage "https://github.com/Stoffbergie/$formula"
+  homepage "$homepage"
   version "$version"
   license "MIT"
 
