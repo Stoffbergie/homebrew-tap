@@ -1,6 +1,6 @@
 cask "airdust" do
-  version "0.1.0"
-  sha256 "31f6a0aa178c84b5a5e9c168f1e691493b5f3f342ac1480353e3a2203aa90cf8"
+  version "0.1.1"
+  sha256 "a43cf2a81ff72f97c5aeddaaaef4629906d59bf5f6bd2664ae474f18f9c9bdcd"
 
   url "https://github.com/Stoffbergie/airdust/releases/download/v#{version}/Airdust-arm64.dmg"
   name "Airdust"
