@@ -1,28 +1,28 @@
 class Beam < Formula
   desc "Share local servers through public HTTPS URLs"
   homepage "https://github.com/Stoffbergie/beam"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Stoffbergie/beam/releases/download/v#{version}/beam-x86_64-apple-darwin.tar.gz"
-      sha256 "b1d523385d7bcc707481b41ddff03add1e5316bdc276183b5a08cd1849036dcc"
+      sha256 "16df98fd798961545397a118c1136a1c161d8bed1fd6a52f18aef72df09dc02b"
     end
     on_arm do
       url "https://github.com/Stoffbergie/beam/releases/download/v#{version}/beam-aarch64-apple-darwin.tar.gz"
-      sha256 "745d1a495d14834478237474a563d3156ee3fac45aef10780e1bb77110373f07"
+      sha256 "66bff95493e39ab763ebd6454a5df44f2199c8e9107896d2829bfd29ead44f39"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Stoffbergie/beam/releases/download/v#{version}/beam-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ac33366dd3e689677f9626c15eb11f26a726d606e65f660d3ea610ddfd058d53"
+      sha256 "17eb3591b32683b3532fe80168dcbcdddc1afde9a2e6537662731ba2dc238b67"
     end
     on_arm do
       url "https://github.com/Stoffbergie/beam/releases/download/v#{version}/beam-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8d7adcb091661ab26e89428e9e5c6c376afb1d212f0140572e5947033b1dbcb5"
+      sha256 "383f0ae5854bc1987b188ee18d9a1357900b2d02b647f4ed4504e58e35d6c6f3"
     end
   end
 
