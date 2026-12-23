@@ -53,4 +53,4 @@ jobs:
             exit 0
           fi
           git commit -m "Update airdust to v$VERSION"
-          git push
+          ./scripts/push-update.sh

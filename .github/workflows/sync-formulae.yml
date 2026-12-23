@@ -41,4 +41,4 @@ jobs:
             git add "Formula/$formula.rb"
             git commit -m "Update $formula to $tag"
           done
-          git push
+          ./scripts/push-update.sh
